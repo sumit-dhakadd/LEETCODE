@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -17,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -33,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0050-powx-n) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
