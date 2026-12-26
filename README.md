@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0169-majority-element) |
 | [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -40,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
