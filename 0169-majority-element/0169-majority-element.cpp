@@ -1,28 +1,17 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        vector<pair<int,int>> ans;
+        int freq = 0;
+        int ans = nums[0];
 
-        sort(nums.begin(), nums.end());
-
-        int freq = 1;
-
-        for(int i = 1; i < nums.size(); i++) {
-            if(nums[i] == nums[i-1])
+        for(int i = 0 ; i< nums.size() ; i++){
+            if(freq == 0)
+                ans = nums[i];
+            if(nums[i] == ans)
                 freq++;
-            else {
-                ans.push_back(make_pair(nums[i-1], freq));
-                freq = 1;
-            }
+            else
+                freq--;
         }
-
-        ans.push_back(make_pair(nums.back(), freq));
-
-        for(auto ele : ans) {
-            if(ele.second > nums.size()/2)
-                return ele.first;
-        }
-
-        return -1;
+        return ans;
     }
 };
