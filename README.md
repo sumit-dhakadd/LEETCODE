@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0050-powx-n) |
+| [3894-traffic-signal-color](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -41,8 +42,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
