@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [3894-traffic-signal-color](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
@@ -95,4 +96,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
