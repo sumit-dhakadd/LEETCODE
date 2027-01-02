@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0125-valid-palindrome) |
 | [1796-second-largest-digit-in-a-string](https://github.com/sumit-dhakadd/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/sumit-dhakadd/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/sumit-dhakadd/LEETCODE/tree/master/0125-valid-palindrome) |
 ## Greedy
 |  |
 | ------- |
